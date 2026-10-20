@@ -42,7 +42,6 @@ class CustomerSerializer(serializers.ModelSerializer):
             'has_subscription',
             'is_active',
             'created_at',
-            'updated_at',
             'comments'
         ]
 

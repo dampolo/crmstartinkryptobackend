@@ -14,8 +14,6 @@ from django.utils.encoding import force_bytes, force_str
 from django.conf import settings
 from django.template.loader import render_to_string
 from django.shortcuts import render
-# from google.oauth2 import id_token
-# from google.auth.transport import requests
 from rest_framework_simplejwt.tokens import RefreshToken
 from django.shortcuts import redirect
 from django.views.decorators.csrf import csrf_exempt
